@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EXAMPRO AI | Developed by SK SAHIL</title>
+
+    <meta name="description" content="EXAMPRO AI - Upload your question papers and create AI-powered mock tests. Developed by SK SAHIL.">
+    <meta name="author" content="SK SAHIL">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="navbar">
+
+        <div class="logo-brand">
+
+            <div class="logo">
+                EXAMPRO <span>AI</span>
+            </div>
+
+            <div class="creator-tag">
+                Developed by <strong>SK SAHIL</strong>
+            </div>
+
+        </div>
+
+        <div class="nav-right">
+            <span class="nav-tag">
+                <span class="status-dot"></span>
+                AI POWERED EXAM PLATFORM
+            </span>
+        </div>
+
+    </header>
+
+
+    <!-- MAIN WEBSITE -->
+
+    <main class="main-container">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-badge">
+                ✦ YOUR PERSONAL AI EXAM ASSISTANT
+            </div>
+
+            <h1>
+                Turn Your Question Papers
+                Into <span>Mock Tests.</span>
+            </h1>
+
+            <p>
+                Upload your own question papers, previous year papers
+                or screenshots. EXAMPRO AI will scan your questions
+                and create an interactive mock test.
+            </p>
+
+        </section>
+
+
+        <!-- UPLOAD SECTION -->
+
+        <section class="upload-section">
+
+            <div class="section-heading">
+                <h2>Create Your Mock Test</h2>
+
+                <p>
+                    Upload your question paper to get started.
+                </p>
+            </div>
+
+
+            <!-- DRAG AND DROP AREA -->
+
+            <div class="upload-box" id="dropZone">
+
+                <div class="upload-symbol">
+                    📄
+                </div>
+
+                <h2>Upload Your Question Paper</h2>
+
+                <p>
+                    Drag and drop your PDF or images here
+                </p>
+
+                <p class="upload-or">
+                    OR
+                </p>
+
+                <label for="questionFile" class="choose-file">
+                    Choose Files
+                </label>
+
+                <input
+                    type="file"
+                    id="questionFile"
+                    accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"
+                    multiple
+                    hidden
+                >
+
+                <small>
+                    Supported: PDF, JPG, JPEG, PNG
+                </small>
+
+                <small>
+                    Maximum 20 files · 15 MB per file
+                </small>
+
+            </div>
+
+
+            <!-- SELECTED FILES -->
+
+            <div class="file-preview hidden" id="filePreview">
+
+                <div class="file-preview-heading">
+
+                    <div>
+                        <h3 id="fileCount">0 Files Selected</h3>
+
+                        <p id="fileSummary">
+                            No files selected
+                        </p>
+                    </div>
+
+                    <button
+                        type="button"
+                        class="remove-btn"
+                        id="removeFile"
+                    >
+                        Remove All
+                    </button>
+
+                </div>
+
+                <div class="file-list" id="fileList"></div>
+
+            </div>
+
+
+            <!-- UPLOAD BUTTON -->
+
+            <button
+                type="button"
+                class="upload-btn"
+                id="uploadBtn"
+                disabled
+            >
+                Upload & Continue →
+            </button>
+
+            <div
+                class="upload-status"
+                id="uploadStatus"
+                aria-live="polite"
+            ></div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="features">
+
+            <div class="feature-card">
+
+                <div class="icon">📄</div>
+
+                <h3>Smart Question Scanning</h3>
+
+                <p>
+                    Extract existing questions from your PDFs
+                    and uploaded images using AI.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="icon">🧠</div>
+
+                <h3>AI Answer Verification</h3>
+
+                <p>
+                    Check answers, understand explanations
+                    and review correct options.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="icon">📊</div>
+
+                <h3>Performance Report</h3>
+
+                <p>
+                    Track your correct, wrong, unanswered
+                    and unverified questions.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- BRANDING FOOTER -->
+
+    <footer class="brand-footer">
+
+        <h2>
+            EXAMPRO <span>AI</span>
+        </h2>
+
+        <p>
+            AI Powered Mock Test Platform
+        </p>
+
+        <div class="footer-divider"></div>
+
+        <p class="developed-text">
+            Developed with ❤️ by
+        </p>
+
+        <h3>
+            SK SAHIL
+        </h3>
+
+        <small>
+            © 2026 EXAMPRO AI. All rights reserved.
+        </small>
+
+    </footer>
+
+
+</body>
+</html>
